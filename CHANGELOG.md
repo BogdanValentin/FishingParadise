@@ -2,8 +2,8 @@
 
 ## 1.2 (2026-09-15)
 
-Supports Minecraft 1.20.4, 1.21.1, 1.21.11 and 26.2. Each version has its own
-jar and its own branch; they are not interchangeable.
+Supports Minecraft 1.20.4, 1.21 to 1.21.1, 1.21.11 and 26.1 to 26.4.1. Each jar
+covers the versions listed in the readme; they are not interchangeable.
 
 ### Fixed
 
